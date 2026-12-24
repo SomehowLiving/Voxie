@@ -1,0 +1,9 @@
+# Not part of the public site.
+.*
+.wrangler
+node_modules
+api
+package.json
+package-lock.json
+vercel.json
+wrangler.jsonc

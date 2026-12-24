@@ -4,17 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="only light" />
-  <meta name="voxie-ratings-api" content="/api/ratings" />
-  <title>Voice stats</title>
+  <!-- Empty turns ratings off: the ratings API in api/ isn't hosted right now. -->
+  <meta name="voxie-ratings-api" content="" />
+  <title>Voxie voice stats: plays, likes and ratings</title>
   <meta name="robots" content="noindex" />
-  <meta name="description" content="Rate voices in your language without knowing who made them: naturalness, pronunciation, intelligibility, accent." />
-  <link rel="canonical" href="https://voxieai.vercel.app/voice-stats" />
+  <meta name="description" content="How listeners take to each Voxie voice: plays, how far each play got, likes and ratings." />
+  <link rel="canonical" href="https://voxie.somehowliving.tech/voice-stats" />
   <meta name="theme-color" content="#f5f7fb" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Voxie" />
-  <meta property="og:url" content="https://voxieai.vercel.app/voice-stats" />
+  <meta property="og:url" content="https://voxie.somehowliving.tech/voice-stats" />
   <meta property="og:title" content="Voxie voice stats" />
-  <meta property="og:image" content="https://voxieai.vercel.app/og.png" />
+  <meta property="og:image" content="https://voxie.somehowliving.tech/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -63,11 +64,10 @@
   <footer class="wrap footer">
     <span class="brand brand-sm">Voxie</span>
     <span>Built on <a href="https://github.com/streamcoreai/streamcore-server" rel="noopener">StreamCore</a> · Apache 2.0</span>
-    <span class="footer-links"><a href="/">Home</a><a href="/try">Try</a><a href="https://github.com/SomehowLiving/Voxie" rel="noopener">GitHub</a><a href="https://github.com/SomehowLiving/Voxie/tree/main/docs/voxie" rel="noopener">Docs</a></span>
+    <span class="footer-links"><a href="/">Home</a><a href="/try">Try</a><a href="https://github.com/SomehowLiving/Voxie" rel="noopener">GitHub</a><a href="https://github.com/SomehowLiving/Voxie/tree/main/docs/voxie" rel="noopener">Docs</a><a href="https://www.somehowliving.tech">Made by Nidhi Prajapati</a></span>
   </footer>
   <script src="/ratings.js" defer></script>
   <script src="/stats.js" defer></script>
   <script src="/nav.js" defer></script>
-  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

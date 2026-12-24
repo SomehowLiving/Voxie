@@ -189,15 +189,7 @@ h1, h2, h3 { margin: 0; font-weight: 500; letter-spacing: -.035em; line-height: 
 .access-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; padding: 48px; background: linear-gradient(135deg, rgba(255, 255, 255, .92), rgba(234, 240, 252, .8)); }
 .access-card h2 { font-size: clamp(30px, 3.6vw, 44px); margin-bottom: 14px; }
 .access-card p { margin: 0; color: var(--ink-2); }
-.access-form { display: grid; gap: 14px; }
-.access-form label { display: grid; gap: 6px; font-size: 13.5px; font-weight: 500; }
-.access-form em { font-style: normal; font-weight: 400; color: var(--ink-3); }
-.access-form input, .access-form textarea { font: 400 15px var(--font); color: var(--ink); background: #fff; border: 1px solid rgba(20, 30, 60, .12); border-radius: 12px; padding: 12px 14px; resize: vertical; }
-.access-form input:focus, .access-form textarea:focus { outline: 2px solid var(--blue); outline-offset: 1px; border-color: transparent; }
-.access-form .btn { justify-self: start; margin-top: 4px; }
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-.form-status { margin: 0; min-height: 1.4em; font-size: 14px; color: var(--ink-2); }
-.form-status.ok { color: #2f7a4b; } .form-status.err { color: #b3402a; }
+.access-links { display: flex; flex-wrap: wrap; gap: 12px; align-self: center; }
 
 .footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 30px 0 44px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--ink-3); }
 .footer a { color: var(--ink-2); text-decoration: none; }

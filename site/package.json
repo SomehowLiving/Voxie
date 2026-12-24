@@ -1,7 +1,11 @@
 {
   "private": true,
   "type": "module",
-  "description": "voxieai.vercel.app: static pages, plus the listener-ratings API in api/ (Vercel Functions).",
+  "description": "voxie.somehowliving.tech: static pages on Cloudflare Workers. api/ holds the listener-ratings API, written for Vercel Functions and not hosted right now.",
+  "scripts": {
+    "dev": "npx -y wrangler@4 dev",
+    "deploy": "npx -y wrangler@4 deploy"
+  },
   "dependencies": {
     "mongodb": "6.10.0"
   }

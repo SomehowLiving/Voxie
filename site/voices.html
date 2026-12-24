@@ -4,16 +4,17 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="only light" />
-  <meta name="voxie-ratings-api" content="/api/ratings" />
+  <!-- Empty turns ratings off: the ratings API in api/ isn't hosted right now. -->
+  <meta name="voxie-ratings-api" content="" />
   <title>Voxie voices: hear every voice in 29 languages</title>
   <meta name="description" content="Listen to every voice Voxie can speak with: 29 languages, Voxie's own self-hosted voices and plug-in providers, each reading the same spoken lines." />
-  <link rel="canonical" href="https://voxieai.vercel.app/voices" />
+  <link rel="canonical" href="https://voxie.somehowliving.tech/voices" />
   <meta name="theme-color" content="#f5f7fb" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Voxie" />
-  <meta property="og:url" content="https://voxieai.vercel.app/voices" />
+  <meta property="og:url" content="https://voxie.somehowliving.tech/voices" />
   <meta property="og:title" content="Voxie voices" />
-  <meta property="og:image" content="https://voxieai.vercel.app/og.png" />
+  <meta property="og:image" content="https://voxie.somehowliving.tech/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -73,7 +74,7 @@
   <footer class="wrap footer">
     <span class="brand brand-sm">Voxie</span>
     <span>Built on <a href="https://github.com/streamcoreai/streamcore-server" rel="noopener">StreamCore</a> · Apache 2.0</span>
-    <span class="footer-links"><a href="/">Home</a><a href="/try">Try</a><a href="https://github.com/SomehowLiving/Voxie" rel="noopener">GitHub</a><a href="https://github.com/SomehowLiving/Voxie/tree/main/docs/voxie" rel="noopener">Docs</a></span>
+    <span class="footer-links"><a href="/">Home</a><a href="/try">Try</a><a href="https://github.com/SomehowLiving/Voxie" rel="noopener">GitHub</a><a href="https://github.com/SomehowLiving/Voxie/tree/main/docs/voxie" rel="noopener">Docs</a><a href="https://www.somehowliving.tech">Made by Nidhi Prajapati</a></span>
   </footer>
   <dialog class="v-dialog glass" id="voiceDialog" aria-labelledby="dTitle">
     <form method="dialog"><button class="d-close" aria-label="Close">×</button></form>
@@ -82,6 +83,5 @@
   <script src="/ratings.js" defer></script>
   <script src="/voices.js" defer></script>
   <script src="/nav.js" defer></script>
-  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
