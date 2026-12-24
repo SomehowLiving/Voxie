@@ -5,19 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="only light" />
   <title>Voxie: voice agents that speak your caller's language</title>
-  <meta name="description" content="Voxie is open-source voice infrastructure for real-time agents. It runs the call (listening, turn-taking, interruptions and the voice) in 29 spoken languages, switches speech-to-text mid-call when the caller's language needs it, and leaves your app to decide what to say." />
-  <link rel="canonical" href="https://voxieai.vercel.app/" />
+  <meta name="description" content="Open-source voice infrastructure for real-time agents. Voxie runs the call in 29 languages: listening, turn-taking, interruptions and the voice." />
+  <link rel="canonical" href="https://voxie.somehowliving.tech/" />
   <meta name="theme-color" content="#f5f7fb" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Voxie" />
-  <meta property="og:url" content="https://voxieai.vercel.app/" />
+  <meta property="og:url" content="https://voxie.somehowliving.tech/" />
   <meta property="og:title" content="Voxie: voice agents that speak your caller's language" />
   <meta property="og:description" content="Open-source voice infrastructure: listen first, real barge-in, a listener per call, and a voice for 29 languages. Your app only decides what to say." />
-  <meta property="og:image" content="https://voxieai.vercel.app/og.png" />
+  <meta property="og:image" content="https://voxie.somehowliving.tech/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://voxieai.vercel.app/og.png" />
+  <meta name="twitter:image" content="https://voxie.somehowliving.tech/og.png" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,7 +25,7 @@
   <link rel="preload" as="image" href="/img/hero.webp" />
   <link rel="stylesheet" href="/styles.css" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Voxie","applicationCategory":"DeveloperApplication","operatingSystem":"Linux","url":"https://voxieai.vercel.app/","codeRepository":"https://github.com/SomehowLiving/Voxie","license":"https://www.apache.org/licenses/LICENSE-2.0","description":"Open-source voice infrastructure for real-time agents: it runs the call in 29 spoken languages and leaves your app to decide what to say.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Open source (Apache 2.0)"}}
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Voxie","applicationCategory":"DeveloperApplication","operatingSystem":"Linux","url":"https://voxie.somehowliving.tech/","codeRepository":"https://github.com/SomehowLiving/Voxie","license":"https://www.apache.org/licenses/LICENSE-2.0","description":"Open-source voice infrastructure for real-time agents: it runs the call in 29 spoken languages and leaves your app to decide what to say.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Open source (Apache 2.0)"}}
   </script>
 </head>
 <body>
@@ -304,14 +304,10 @@ VOXIE_TAG=56d3a3b docker compose -f compose.release.yaml up</code></pre></div>
           <h2 id="access-title">Want us to run it for you?</h2>
           <p>Hosted Voxie, or help taking it to production on your own servers. Tell us what you're building and we'll get back to you.</p>
         </div>
-        <form class="access-form" novalidate>
-          <label><span class="lbl">Work email</span><input name="email" type="email" autocomplete="email" required placeholder="you@company.com" /></label>
-          <label><span class="lbl">Company <em>(optional)</em></span><input name="company" autocomplete="organization" placeholder="Acme" /></label>
-          <label><span class="lbl">What are you building? <em>(optional)</em></span><textarea name="use_case" rows="3" placeholder="A support line that answers in Hindi and Tamil…"></textarea></label>
-          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <button class="btn btn-dark" type="submit">Talk to us <span class="arr" aria-hidden="true">→</span></button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
+        <div class="access-links">
+          <a class="btn btn-dark" href="https://www.somehowliving.tech">Get in touch <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-line" href="https://github.com/SomehowLiving/Voxie/issues" rel="noopener">Open an issue</a>
+        </div>
       </div>
     </section>
   </main>
@@ -319,11 +315,10 @@ VOXIE_TAG=56d3a3b docker compose -f compose.release.yaml up</code></pre></div>
   <footer class="wrap footer">
     <span class="brand brand-sm">Voxie</span>
     <span>Built on <a href="https://github.com/streamcoreai/streamcore-server" rel="noopener">StreamCore</a> · Apache 2.0</span>
-    <span class="footer-links"><a href="https://github.com/SomehowLiving/Voxie" rel="noopener">GitHub</a><a href="https://github.com/SomehowLiving/Voxie/tree/main/docs/voxie" rel="noopener">Docs</a><a href="https://www.voiceaiagents.io/">Compare voice AI agents</a><a href="#top">Back to top</a></span>
+    <span class="footer-links"><a href="https://github.com/SomehowLiving/Voxie" rel="noopener">GitHub</a><a href="https://github.com/SomehowLiving/Voxie/tree/main/docs/voxie" rel="noopener">Docs</a><a href="https://www.voiceaiagents.io/">Compare voice AI agents</a><a href="#top">Back to top</a><a href="https://www.somehowliving.tech">Made by Nidhi Prajapati</a></span>
   </footer>
 
   <script src="/main.js" defer></script>
   <script src="/nav.js" defer></script>
-  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

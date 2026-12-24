@@ -1,7 +1,5 @@
 // Voxie's landing page: the nav, language tabs, copy buttons, the GitHub
-// star count and the talk-to-us form. No dependencies.
-
-const API = "https://api-production-471b.up.railway.app/api";
+// star count and the rippling pictures. No dependencies.
 
 // --- the nav gets a hairline once you scroll ------------------------------------
 const nav = document.querySelector(".nav");
@@ -42,50 +40,6 @@ for (const btn of document.querySelectorAll(".copy")) {
     setTimeout(() => { btn.textContent = "Copy"; }, 1800);
   });
 }
-
-// --- talk to us -------------------------------------------------------------------------
-const form = document.querySelector(".access-form");
-const status = form.querySelector(".form-status");
-form.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const data = Object.fromEntries(new FormData(form));
-  if (!form.email.checkValidity()) {
-    status.className = "form-status err";
-    status.textContent = "Enter a valid work email.";
-    form.email.focus();
-    return;
-  }
-  const params = new URLSearchParams(location.search);
-  let source = params.get("utm_source") || undefined;
-  if (!source && document.referrer) { try { source = new URL(document.referrer).hostname; } catch { /* none */ } }
-  const button = form.querySelector("button");
-  button.disabled = true;
-  status.className = "form-status";
-  status.textContent = "Sending…";
-  try {
-    const res = await fetch(`${API}/v1/access-requests`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        product: "voxie",
-        email: data.email,
-        ...(data.company ? { company: data.company } : {}),
-        ...(data.use_case ? { use_case: data.use_case } : {}),
-        ...(source ? { source } : {}),
-        ...(data.website ? { website: data.website } : {}),
-      }),
-    });
-    if (!res.ok) throw new Error((await res.json().catch(() => ({}))).message || "Couldn't send that. Try again in a minute.");
-    status.className = "form-status ok";
-    status.textContent = "Thanks. We'll be in touch at that address soon.";
-    form.reset();
-  } catch (err) {
-    status.className = "form-status err";
-    status.textContent = err.message || "Couldn't send that. Try again in a minute.";
-  } finally {
-    button.disabled = false;
-  }
-});
 
 // --- liquid images: tap and the picture ripples like water ---------------------------
 // Each .liquid element's picture (data-img) is drawn by WebGL with "cover" fit

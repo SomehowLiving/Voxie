@@ -1,0 +1,16 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  // Static files only: there is no Worker script, so a visit runs no code.
+  // From this folder: `npx wrangler@4 dev` to preview, `npx wrangler@4 deploy`
+  // to publish. There is no build step.
+  "name": "voxie-site",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    // This folder as it is, minus what .assetsignore lists.
+    "directory": ".",
+    "not_found_handling": "404-page"
+  },
+  "routes": [{ "pattern": "voxie.somehowliving.tech", "custom_domain": true }]
+}
